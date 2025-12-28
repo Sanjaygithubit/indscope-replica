@@ -5,7 +5,7 @@ import { scrollReveal } from "./utils/scrollReveal";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import About from "./components/About";
-import Whatwedo from "./components/whatwedo";
+import WhatWeDo from "./components/ WhatWeDo";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
 import OurValues from "./components/OurValues";
@@ -24,7 +24,7 @@ function App() {
       <Header />
       <div className="reveal"><Hero /></div>
       <div className="reveal"><About /></div>
-      <div className="reveal"><Whatwedo /></div>
+      <div className="reveal"><WhatWeDo /></div>
       <div className="reveal"><Services /></div>
       <div className="reveal"><Portfolio /></div>
       <div className="reveal"><OurValues /></div>
