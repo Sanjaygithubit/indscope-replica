@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Poppins', sans-serif;
+   background-color: #070b16;
+   padding-top: 80px;
+}
+
+ /* Default slide look */
+.portfolio-swiper .swiper-slide {
+  opacity: 0.45;
+  transform: scale(0.92);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.portfolio-swiper .swiper-slide-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.portfolio-swiper .swiper-slide-prev,
+.portfolio-swiper .swiper-slide-next {
+  opacity: 0.75;
+  transform: scale(0.96);
+
+}
+/* Initial hidden state */
+/* Base hidden state */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1),
+              transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* ===============================
+   SAFE REVEAL (NO WHITE FLASH)
+================================ */
+
+/* Hidden ONLY AFTER JS IS READY */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1),
+    transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Visible */
+.js .reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===============================
+   IMAGE SOFT ZOOM (SAFE)
+================================ */
+
+.js .reveal-zoom {
+  opacity: 0;
+  transform: scale(0.96);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.js .reveal-zoom.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+
+/* =================================
+   INDSCOPE HEADER (ENTRY ONLY)
+   ================================= */
+
+header {
+  opacity: 0;
+  transform: translateY(-12px);
+  animation:HeaderIn 0.45s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes HeaderIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
